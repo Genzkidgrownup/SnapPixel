@@ -31,7 +31,7 @@
 15. [2026-10-10: Here in this session  , I started my recording after realizing my lapse was not on and i was in Huddle with the hardware experts .I made the PCB fit into the Enclosure and The important here is that i](#2026-10-10-here-in-this-session-i-started-my-recording-after)
 16. [2026-10-10: ![Screenshot 2026-10-11 022649](https://halflife.hackclub-assets.com/hackclub-half-life/sessions/fEl27nUId85bdpY1FRjmh6N1ebYpyxYm/b48a75e4def0f844fc4e12f3ae39cbb5cfc4777b2b5849cd8a859396c494f342.png)](#2026-10-10-screenshot-2026-10-11-022649httpshalflifehackclub)
 17. [2026-10-11: Here in this session i finally made the last enclosure of SnapPixel , and its sunday night here , so i suppose there are no upgrades more to be done here , if also there are upgrades to be done , I wo](#2026-10-11-here-in-this-session-i-finally-made-the-last-encl)
-18. [2026-12-28: Work session](#2026-12-28-work-session)
+18. [2026-12-28: Here almost all of one hour, I spent it on soldering everything and then I placed all the components on my PCB but I was facing so many problems.](#2026-12-28-here-almost-all-of-one-hour-i-spent-it-on-solderi)
 
 ## Design
 
@@ -296,9 +296,21 @@ So , Lets call it  Week 1
 
 ## Build
 
-### 2026-12-28: Work session
+### 2026-12-28: Here almost all of one hour, I spent it on soldering everything and then I placed all the components on my PCB but I was facing so many problems.
 
 **4.02h**
+
+Here almost all of one hour, I spent it on soldering everything and then I placed all the components on my PCB but I was facing so many problems.
+
+First I had the plan to first install headers, then install the Arduino Nano and other things. I tried that for the first time and nothing was assembling and was in the correct place so I disposed of that PCB. As we are getting a 5 PCB board, I'm using another one. In that one I soldered everything very tightly. The buzzer wasn't fitting and I was having so many problems so I made it as small as possible, like pressed every component.
+
+After the PCB was done I soldered the switch. I'm soldering the switch outside of the PCB and just getting the wires in the PCB because it should fit the enclosure in the perfect way. I installed those two buttons, then I glued the outer lead, then I soldered those wires on my PCB. After that I soldered my TP4056 with battery and then soldered some more wires which came into the PCB. Then I shouldered, like I made it fit to the enclosure so it is rechargeable.
+
+After that I soldered the switch and then put it in the PCB, then fit it in the enclosure. After that I couldn't place the OLED because there was a little bit of a size problem. What I did was I attached it from the backside so it's lit.
+
+Then I uploaded the code and I was facing some problems. After solving that, what happened in my code was that it was in X3D but the actual address of the OLED was 3C. I just replaced that with 3C and uploaded the code. Then it works.
+
+I did this work in 2 days. I just recorded the labs and then I published it on Monday. That's what I did. In the extra 1 hour I sanded the whole Snap Pixel. I thought it would be very ridiculous to record a new video just for sanding the whole thing. I sanded everything and there were some supports which I needed to remove from the heart. I removed them at the backside and then I colored it a bit. That's all that I did in the 4 hours.
 
 [Timelapse](https://lookout.hackclub.com/api/media/dbe01a9d-4215-44ed-b7aa-6650e17d78e6/video.mp4)
 
