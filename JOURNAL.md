@@ -33,7 +33,7 @@
 17. [2026-10-11: Here in this session i finally made the last enclosure of SnapPixel , and its sunday night here , so i suppose there are no upgrades more to be done here , if also there are upgrades to be done , I wo](#2026-10-11-here-in-this-session-i-finally-made-the-last-encl)
 18. [2026-12-28: Here almost all of one hour, I spent it on soldering everything and then I placed all the components on my PCB but I was facing so many problems.](#2026-12-28-here-almost-all-of-one-hour-i-spent-it-on-solderi)
 19. [2026-12-29: Hey I'm just putting time lapses. Tell, I'm writing what I've done because I know, as a reviewer, it helps you all, and still journaling things feels very good.](#2026-12-29-hey-im-just-putting-time-lapses-tell-im-writing-w)
-20. [2026-12-29: Work session](#2026-12-29-work-session)
+20. [2026-12-29: Hey once again, I'm here.](#2026-12-29-hey-once-again-im-here)
 
 ## Design
 
@@ -346,8 +346,16 @@ The coding part is done and now I will be moving to the PCB part, designing the 
 
 [Timelapse](https://lookout.hackclub.com/api/media/2434113c-a3b5-4df1-8c1c-5660cc3251a3/video.mp4)
 
-### 2026-12-29: Work session
+### 2026-12-29: Hey once again, I'm here.
 
 **1.88h**
+
+Hey once again, I'm here.
+
+In this station I made my schematics from scratch by following the block diagram and added some more parts, such as an SPD slide switch. From push buttons I shifted to keycaps because it will look so much cooler.
+
+I couldn't find a TFT symbol or footprint so I used a 01 into 08 con 2.54 pitch connector. I made it work as a TFT display. I did the PCB work, routed the whole board, and made the schematic. I added the silk screen and everything.
+
+That took me around 1 hour 53 minutes. I hope this is very reasonable because I have made the schematic and both the PCBs in 1 hour 53 minutes. That's it.
 
 [Timelapse](https://lookout.hackclub.com/api/media/2d11a42d-2eb6-471a-9636-dcb90f04f8ba/video.mp4)
